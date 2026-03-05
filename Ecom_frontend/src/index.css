@@ -2,4 +2,9 @@
 
 a.active hr{
     display: block;
+    
+}
+a.active p{
+    color:black
+    
 }
