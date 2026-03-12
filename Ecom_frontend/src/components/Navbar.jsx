@@ -9,8 +9,10 @@ const Navbar = () => {
 
   return (
     <div className='flex items-center justify-between py-5 font-medium '>
-
-        <img className='w-36' alt='' src={assets.logo}/>
+        <Link to='/'>
+            <img className='w-36' alt='' src={assets.logo}/>
+        </Link>
+        
 
         <ul className='hidden sm:flex gap-5 text-sm text-gray-700'>
 
@@ -63,10 +65,10 @@ const Navbar = () => {
 
                 </div>
                 <div className='flex flex-col' onClick={()=>setVisible(false)}>
-                    <NavLink className='pt-2 pl-6 border-b border-t' to='/'>HOME</NavLink>
-                    <NavLink className='pt-2 pl-6 border-b' to='/collections'>COLLECTIONS</NavLink>
-                    <NavLink className='pt-2 pl-6 border-b' to='/about'>ABOUT</NavLink>
-                    <NavLink className='pt-2 pl-6 border-b' to='/contact'>CONTACT</NavLink>
+                    <NavLink className='pt-2 pl-6 border-b border-t hover:text-grey-900' to='/'>HOME</NavLink>
+                    <NavLink className='pt-2 pl-6 border-b hover:text-grey-900' to='/collections'>COLLECTIONS</NavLink>
+                    <NavLink className='pt-2 pl-6 border-b hover:text-grey-900' to='/about'>ABOUT</NavLink>
+                    <NavLink className='pt-2 pl-6 border-b hover:text-grey-900' to='/contact'>CONTACT</NavLink>
 
                 </div>
   
